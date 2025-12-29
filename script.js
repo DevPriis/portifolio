@@ -12,7 +12,7 @@ function animateTitles() {
 window.addEventListener("scroll", animateTitles);
 animateTitles();
 
-/* === CARROSSEL === */
+/* CARROSSEL = */
 const track = document.querySelector('.carousel-track');
 const cards = document.querySelectorAll('.card');
 let index = 0;
